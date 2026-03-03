@@ -1,8 +1,8 @@
-// final String tablePersonne = 'personne';
-// final String colonneId = 'id';
-// final String colonneNom = 'nom';
-// final String colonnePrenom = 'prenom';
-// final String colonneAge = 'age';
+final String tablePersonne = 'personne';
+final String colonneId = 'id';
+final String colonneNom = 'nom';
+final String colonnePrenom = 'prenom';
+final String colonneAge = 'age';
 
 class Personne {
   // int id;
