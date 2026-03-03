@@ -5,10 +5,10 @@ final String colonnePrenom = 'prenom';
 final String colonneAge = 'age';
 
 class Personne {
-  // int id;
-  // String nom;
-  // String prenom;
-  // String age;
+  late int id;
+  late String nom;
+  late String prenom;
+  late String age;
   //
   // Personne();
   //
